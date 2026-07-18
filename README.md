@@ -112,4 +112,3 @@ This project demonstrates the complete workflow of a sales forecasting system, f
 
 **Jaya sri B**
 
-If you found this project helpful, consider giving it a ⭐ on GitHub.
